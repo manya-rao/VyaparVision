@@ -1,0 +1,212 @@
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  background: linear-gradient(135deg, #eef4ff, #ffffff);
+  font-family: Arial, sans-serif;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 440px;
+  padding: 36px;
+  background: #ffffff;
+  border: 1px solid #e3eaf5;
+  border-radius: 20px;
+  box-shadow: 0 18px 55px rgba(11, 31, 77, 0.12);
+}
+
+.auth-brand {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.auth-logo {
+  width: 54px;
+  height: 54px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 12px;
+  border-radius: 16px;
+  background: #0b1f4d;
+  color: white;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.auth-brand h1 {
+  color: #0b1f4d;
+  font-size: 27px;
+  margin: 0 0 8px;
+}
+
+.auth-brand p,
+.auth-subtitle {
+  color: #71809a;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.auth-tabs {
+  display: flex;
+  padding: 5px;
+  margin-bottom: 26px;
+  border-radius: 10px;
+  background: #f0f4fb;
+}
+
+.auth-tabs button {
+  flex: 1;
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  color: #64729c;
+  background: transparent;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.auth-tabs button.active {
+  color: #0b1f4d;
+  background: white;
+  box-shadow: 0 2px 8px rgba(11, 31, 77, 0.08);
+}
+
+.auth-card h2 {
+  margin-bottom: 6px;
+  color: #0b1f4d;
+  font-size: 23px;
+}
+
+.auth-subtitle {
+  margin-bottom: 24px;
+}
+
+.auth-card form label {
+  display: block;
+  margin-bottom: 17px;
+  color: #253655;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.auth-card input {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 8px;
+  padding: 13px 14px;
+  border: 1px solid #d9e2f0;
+  border-radius: 9px;
+  outline: none;
+  font-size: 14px;
+  background: #fff;
+}
+
+.auth-card input:focus {
+  border-color: #2867d7;
+  box-shadow: 0 0 0 3px rgba(40, 103, 215, 0.1);
+}
+
+.forgot-link {
+  display: block;
+  margin: -4px 0 20px auto;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: #2867d7;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.auth-submit {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 9px;
+  background: #174aab;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.auth-submit:hover {
+  background: #0b1f4d;
+}
+
+.auth-submit:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.auth-message {
+  margin-top: 18px;
+  padding: 12px;
+  border-radius: 8px;
+  background: #eef4ff;
+  color: #174aab;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.auth-footer {
+  margin-top: 25px;
+  text-align: center;
+  color: #8793a8;
+  font-size: 12px;
+}
+
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 25px 20px;
+  }
+}
+
+/* Make all authentication fields readable */
+.auth-card input,
+.auth-card input:focus,
+.auth-card input:active {
+  background-color: #ffffff !important;
+  color: #111827 !important;
+  -webkit-text-fill-color: #111827 !important;
+  caret-color: #111827 !important;
+  opacity: 1 !important;
+}
+
+/* Make placeholder text visible */
+.auth-card input::placeholder {
+  color: #6b7280 !important;
+  -webkit-text-fill-color: #6b7280 !important;
+  opacity: 1;
+}
+
+/* Fix browser autofill colours */
+.auth-card input:-webkit-autofill,
+.auth-card input:-webkit-autofill:hover,
+.auth-card input:-webkit-autofill:focus {
+  -webkit-text-fill-color: #111827 !important;
+  -webkit-box-shadow: 0 0 0 1000px #ffffff inset !important;
+  caret-color: #111827 !important;
+}
+
+/* Keep labels and headings readable */
+.auth-card label,
+.auth-card h1,
+.auth-card h2,
+.auth-card p {
+  color: #0b1f4d;
+}
+
+.auth-card .auth-subtitle,
+.auth-brand p,
+.auth-footer {
+  color: #64748b;
+}
+
+.auth-card .auth-message {
+  color: #174aab;
+}
